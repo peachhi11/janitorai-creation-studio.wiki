@@ -1,20 +1,20 @@
-Welcome to the janitorai-creation-studio wiki!
+# Welcome to the janitorai-creation-studio wiki!
 
-MCP tools
-***
-Generation and persona tools
-Tool	Purpose
-***
-create_character	Generate a complete Janitor AI bot definition.
-***
-revise_character	Revise an existing bot while preserving unrequested canon.
-create_user_persona	Create an independent reusable persona with full and compact exports.
-adapt_persona_to_bot	Create a setting- and bot-specific adaptation without changing permanent persona canon.
-update_persona_canon	Promote explicitly selected roleplay discoveries into permanent canon.
-promote_persona_to_character	Convert a portable persona into a complete bot definition.
-Generation inputs may select references with referenceIds, provide a referenceQuery, disable retrieval with useReferences: false, and limit retrieved sources with maxReferenceSources.
+## MCP tools:
 
-Persistence tools
+### Generation and persona tools
+
+|**Tool**|**Purpose**|
+|create_character|Generate a complete Janitor AI bot definition.|
+|revise_character|	Revise an existing bot while preserving unrequested canon.|
+|create_user_persona|	Create an independent reusable persona with full and compact exports.|
+|adapt_persona_to_bot|	Create a setting- and bot-specific adaptation without changing permanent persona canon.|
+|update_persona_canon|	Promote explicitly selected roleplay discoveries into permanent canon.|
+|promote_persona_to_character|	Convert a portable persona into a complete bot definition.|
+|Generation inputs may select references with referenceIds, provide a referenceQuery, disable retrieval with useReferences: false, and limit |retrieved sources with maxReferenceSources.|
+
+### Persistence tools
+
 Tool	Purpose
 save_character	Persist a character or persona record locally.
 list_characters	List persisted records without exposing secrets.
