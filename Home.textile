@@ -1,9 +1,12 @@
 Welcome to the janitorai-creation-studio wiki!
 
 MCP tools
+***
 Generation and persona tools
 Tool	Purpose
+***
 create_character	Generate a complete Janitor AI bot definition.
+***
 revise_character	Revise an existing bot while preserving unrequested canon.
 create_user_persona	Create an independent reusable persona with full and compact exports.
 adapt_persona_to_bot	Create a setting- and bot-specific adaptation without changing permanent persona canon.
