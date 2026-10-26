@@ -1,8 +1,8 @@
-# Welcome to the janitorai-creation-studio wiki!
+> **Welcome to the janitorai-creation-studio wiki!**
 
-## MCP tools:
+>> **MCP tools:**
 
-### Generation and persona tools
+>>> **Generation and persona tools**
 
 |**Tool**|**Purpose**|
 |create_character|Generate a complete Janitor AI bot definition.|
@@ -13,7 +13,7 @@
 |promote_persona_to_character|	Convert a portable persona into a complete bot definition.|
 |Generation inputs may select references with referenceIds, provide a referenceQuery, disable retrieval with useReferences: false, and limit retrieved sources with maxReferenceSources.|
 
-### Persistence tools
+>>> Persistence tools
 
 Tool	Purpose
 save_character	Persist a character or persona record locally.
