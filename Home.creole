@@ -11,7 +11,7 @@
 |adapt_persona_to_bot|	Create a setting- and bot-specific adaptation without changing permanent persona canon.|
 |update_persona_canon|	Promote explicitly selected roleplay discoveries into permanent canon.|
 |promote_persona_to_character|	Convert a portable persona into a complete bot definition.|
-|Generation inputs may select references with referenceIds, provide a referenceQuery, disable retrieval with useReferences: false, and limit |retrieved sources with maxReferenceSources.|
+|Generation inputs may select references with referenceIds, provide a referenceQuery, disable retrieval with useReferences: false, and limit retrieved sources with maxReferenceSources.|
 
 ### Persistence tools
 
